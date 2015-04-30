@@ -1,4 +1,4 @@
-The <a href='https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Hooks.pas'>Vcl.Styles.Hook</a> unit,  patch a set of WinApi and UxTheme methods in order to fix the system colors used by some VCL components and also replace some elements of the Windows Native Theme patching the DrawThemeBackground and DrawThemeBackgroundEx methods.
+The <a href='https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Hooks.pas'>Vcl.Styles.Hook</a> unit, install a set of hooks in a few WinApi ([GetSysColor](https://msdn.microsoft.com/en-us/library/windows/desktop/ms724371(v=vs.85).aspx), [GetSysColorBrush](https://msdn.microsoft.com/en-us/library/windows/desktop/dd144927(v=vs.85).aspx)) and Windows Themes (UxTheme) methods like [DrawThemeBackground](https://msdn.microsoft.com/en-us/library/windows/desktop/bb773289%28v=vs.85%29.aspx) and [DrawThemeBackgroundEx](https://msdn.microsoft.com/en-us/library/windows/desktop/bb773294(v=vs.85).aspx), this allow to manipulate the drawing of the system elements which are not reachable via another method. 
 
 # Screenshots #
 
