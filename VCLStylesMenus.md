@@ -10,7 +10,7 @@ The standard VCL Styles (Delphi XE2- XE5) doesn't support Popup menus, this mean
 
  ![https://theroadtodelphi.files.wordpress.com/2014/01/6.png](https://theroadtodelphi.files.wordpress.com/2014/01/6.png)
 
-### Delphi XE6-XE7 ###
+### Delphi XE6-XE8 ###
 
 Starting with Delphi XE6 the code to style the popup menus was licensed to Embarcadero, via a non-exclusive proprietary license. So from now you can choose between the Embarcadero version of the style menus or still using the VCL Style Utils. If you want still using the VCL Styles Utils version. you must include the Vcl.Styles.Utils.Menus unit and made the next changes.
 
