@@ -1,4 +1,4 @@
-The <a href='http://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.Hooks.pas'>Vcl.Styles.Hook</a> unit,  patch a set of WinApi and UxTheme methods in order to fix the system colors used by some VCL components and also replace some elements of the Windows Native Theme patching the DrawThemeBackground and DrawThemeBackgroundEx methods.
+The <a href='https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Hooks.pas'>Vcl.Styles.Hook</a> unit,  patch a set of WinApi and UxTheme methods in order to fix the system colors used by some VCL components and also replace some elements of the Windows Native Theme patching the DrawThemeBackground and DrawThemeBackgroundEx methods.
 
 # Screenshots #
 
@@ -51,6 +51,6 @@ TDateTimePicker and TMonthCalendar with VCL Styles + Vcl.Styles.Hooks unit
 
 For more info check the articles
 
-* http://theroadtodelphi.wordpress.com/2014/08/06/vcl-styles-utils-new-feature/
-* http://theroadtodelphi.wordpress.com/2013/12/07/vcl-styles-utils-project-new-addition-patch-for-system-colors/
-* http://theroadtodelphi.wordpress.com/2014/11/04/vcl-styles-utils-major-update-dialogs-progressbar-datetimepicker-listview-and-more/
+* [VCL Styles Utils New Feture](http://theroadtodelphi.wordpress.com/2014/08/06/vcl-styles-utils-new-feature/)
+* [VCL Styles Utils Project New Addition - Patch for System Colors ](http://theroadtodelphi.wordpress.com/2013/12/07/vcl-styles-utils-project-new-addition-patch-for-system-colors/)
+* [VCL Styles Utils Major Update](http://theroadtodelphi.wordpress.com/2014/11/04/vcl-styles-utils-major-update-dialogs-progressbar-datetimepicker-listview-and-more/)
