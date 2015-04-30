@@ -1,4 +1,4 @@
-The [Vcl.Styles.Utils](https://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.Utils.pas) unit contain a set classes to modify the VCL Styles in run-time manipulating the visual elements and fonts.
+The [Vcl.Styles.Utils](https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Utils.pas) unit contain a set classes to modify the VCL Styles in run-time manipulating the visual elements and fonts.
 
 Currently all these operations are supported.
 
