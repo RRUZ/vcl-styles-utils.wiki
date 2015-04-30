@@ -1,4 +1,4 @@
-The <a href='http://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.Fixes.pas'>Vcl.Styles.Fixes</a> unit includes a set of fixes for these QC reports.
+The <a href='https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Fixes.pas'>Vcl.Styles.Fixes</a> unit includes a set of fixes for these QC reports.
 
 <lu>
  <li><a href='http://qc.embarcadero.com/wc/qcmain.aspx?d=103708'>#103708</a></li>
