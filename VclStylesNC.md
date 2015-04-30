@@ -1,4 +1,4 @@
-The [Vcl.Styles.NC](https://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.NC.pas) unit allows add controls in the Non Client Area of the forms through the TNCControls component, you can try a sample application [here](https://code.google.com/p/vcl-styles-utils/source/browse/#svn%2Ftrunk%2FVcl%20Styles%20Utils%20NC%20(Demo%20App)).
+The [Vcl.Styles.NC](https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.NC.pas) unit allows add controls in the Non Client Area of the forms through the TNCControls component, you can try a sample application [here](https://github.com/RRUZ/vcl-styles-utils/tree/master/Vcl%20Styles%20Utils%20NC%20(Demo%20App)).
 
 ### sample code ###
 The next code shows how add a button to the title bar of the form.
