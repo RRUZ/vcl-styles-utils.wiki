@@ -1,4 +1,4 @@
-The [Vcl.Styles.Utils.Forms](https://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.Utils.Forms.pas) unit add support for styling the Standard Windows dialogs.  To activate this functionality the _UseLatestCommonDialogs_ global variable must be set to false.
+The [Vcl.Styles.Utils.Forms](https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Utils.Forms.pas) unit add support for styling the Standard Windows dialogs.  To activate this functionality the _UseLatestCommonDialogs_ global variable must be set to false.
 
 Also you must include these units on the project.
 
@@ -15,6 +15,7 @@ Also you must include these units on the project.
   * Vcl.Styles.Utils.SysStyleHook
 
 ### Screenshots ###
+
 ![https://dl.dropboxusercontent.com/u/12733424/Blog/Vcl%20Styles/XE6%20Premium%20styles/Jet.gif](https://dl.dropboxusercontent.com/u/12733424/Blog/Vcl%20Styles/XE6%20Premium%20styles/Jet.gif)
 
 ![https://theroadtodelphi.files.wordpress.com/2014/11/2014-11-04-15_14_27-open.png](https://theroadtodelphi.files.wordpress.com/2014/11/2014-11-04-15_14_27-open.png)
@@ -36,6 +37,5 @@ Also you must include these units on the project.
 
 ### Related articles ###
 
-[The VCL Styles Utils Project now supports dialogs and popup menus](http://theroadtodelphi.wordpress.com/2013/11/11/the-vcl-styles-utils-project-now-supports-dialogs-and-popup-menus/)
-
-[VCL Styles Utils, Embarcadero Agreement and Delphi XE6](http://theroadtodelphi.wordpress.com/2014/04/21/vcl-styles-utils-embarcadero-agreement-and-delphi-xe6/)
+* [The VCL Styles Utils Project now supports dialogs and popup menus](http://theroadtodelphi.wordpress.com/2013/11/11/the-vcl-styles-utils-project-now-supports-dialogs-and-popup-menus/)
+* [VCL Styles Utils, Embarcadero Agreement and Delphi XE6](http://theroadtodelphi.wordpress.com/2014/04/21/vcl-styles-utils-embarcadero-agreement-and-delphi-xe6/)
