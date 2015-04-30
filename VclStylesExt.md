@@ -1,13 +1,10 @@
-The [Vcl.Styles.Ext](https://code.google.com/p/vcl-styles-utils/source/browse/trunk/Common/Vcl.Styles.Ext.pas) unit extends the [TStyleManager](http://docwiki.embarcadero.com/VCL/en/Themes.TStyleManager) Delphi class adding new properties and methods to list, remove and reload VCL Styles.
+The [Vcl.Styles.Ext](https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Styles.Ext.pas) unit extends the [TStyleManager](http://docwiki.embarcadero.com/VCL/en/Themes.TStyleManager) Delphi class adding new properties and methods to list, remove and reload the VCL Styles.
 
-
-Example to remove a vcl style
+Example to remove a VCL Style
 
 ```delphi
  TStyleManager.RemoveStyle('Carbon');
 ```
-
-
 
 This unit also a define a new class called _TCustomStyleExt_ that descends of the [TCustomStyle](http://docwiki.embarcadero.com/VCL/en/Vcl.Styles.TCustomStyle) and allow you to access to the RAW data of the VCL Styles like bitmaps, fonts and colors.
 
