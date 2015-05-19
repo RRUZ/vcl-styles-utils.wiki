@@ -8,20 +8,20 @@ procedure TForm1.FormCreate(Sender: TObject);
 begin
  NCControls:=TNCControls.Create(Self);
  //Add a NC Button
- NCControls.List.Add(TNCButton.Create(NCControls));
+ NCControls.Add(TNCButton.Create(NCControls));
  //Set the style of the button
- NCControls.List[0].Style := nsSplitButton;
+ NCControls[0].Style := nsSplitButton;
  //Set the style of the image
- NCControls.List[0].ImageStyle := isGrayHot;
+ NCControls[0].ImageStyle := isGrayHot;
  //Set the image list
- NCControls.List[0].Images := ImageList1;
- NCControls.List[0].ImageIndex := 3;
+ NCControls[0].Images := ImageList1;
+ NCControls[0].ImageIndex := 3;
  //Set the bounds
- NCControls.List[0].BoundsRect := Rect(30,5,100,25);
- NCControls.List[0].Caption := 'Menu';
+ NCControls[0].BoundsRect := Rect(30,5,100,25);
+ NCControls[0].Caption := 'Menu';
  //Assign the menu and events.
- NCControls.List[0].DropDownMenu:= PopupMenu1;
- NCControls.List[0].OnClick := ButtonNCClick;
+ NCControls[0].DropDownMenu:= PopupMenu1;
+ NCControls[0].OnClick := ButtonNCClick;
 end;
 
 ```
