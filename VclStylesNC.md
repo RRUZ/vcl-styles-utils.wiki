@@ -34,3 +34,5 @@ end;
 ### Related Articles ###
 
 [VCL Styles Utils – New Feature : Non Client Area Controls](http://theroadtodelphi.wordpress.com/2014/08/24/vcl-styles-utils-new-feature-non-client-area-controls/)
+
+[VCL Styles Utils and NonClient Area – New features](https://theroadtodelphi.wordpress.com/2015/05/19/vcl-styles-nonclient-area-new-features/)
