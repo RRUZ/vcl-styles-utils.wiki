@@ -42,10 +42,3 @@ Also you must include these units on the project.
 * [VCL Styles Utils, Embarcadero Agreement and Delphi XE6](http://theroadtodelphi.wordpress.com/2014/04/21/vcl-styles-utils-embarcadero-agreement-and-delphi-xe6/)
 * [VCL Styles Utils – Now supports the New Common Dialogs](https://theroadtodelphi.wordpress.com/2015/07/13/vcl-styles-utils-now-supports-the-new-common-dialogs/)
 * [VCL Styles Utils and RAD Studio 10 Seattle](https://theroadtodelphi.wordpress.com/2015/09/02/vcl-styles-utils-and-rad-studio-10-seattle/)
-
-
-## Important Note for RAD Studio 10 Seattle users.
- The Styling of the modern dialogs is not compatible with the Enable High DPI option of the Application manifest. You must uncheck this option if you want active the styling of the dialogs.
-
-![https://cloud.githubusercontent.com/assets/11446959/9676542/bc76a2a2-52a3-11e5-8de6-376ae0164ec3.png](https://cloud.githubusercontent.com/assets/11446959/9676542/bc76a2a2-52a3-11e5-8de6-376ae0164ec3.png)
- 
