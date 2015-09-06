@@ -22,3 +22,8 @@ Task Dialog with VCL Styles enabled
 ### Related articles ###
 
 * [VCL Styles Utils – Now supports the TTaskDialog component](http://theroadtodelphi.wordpress.com/2014/10/09/vcl-styles-utils-now-supports-the-ttaskdialog-component/)
+
+## Important Note for RAD Studio 10 Seattle users.
+ The Styling of the task dialogs is not compatible with the Enable High DPI option of the Application manifest. You must uncheck this option if you want active the styling of the dialogs.
+
+![https://cloud.githubusercontent.com/assets/11446959/9676542/bc76a2a2-52a3-11e5-8de6-376ae0164ec3.png](https://cloud.githubusercontent.com/assets/11446959/9676542/bc76a2a2-52a3-11e5-8de6-376ae0164ec3.png)
