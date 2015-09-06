@@ -12,7 +12,7 @@ Also you must include these units on the project.
   * Vcl.Styles.Utils.Forms        //Style dilaogs box (class #32770)
   * Vcl.Styles.Utils.StdCtrls     //Style buttons, static, and so on
   * Vcl.Styles.Utils.ComCtrls     //Style SysTreeView32, SysListView32
-  * Vcl.Styles.Utils.ScreenTips   //Style Screen 
+  * Vcl.Styles.Utils.ScreenTips   //Style the tooltips_class32 class 
   * Vcl.Styles.Utils.SysControls  
   * Vcl.Styles.Utils.SysStyleHook 
 
@@ -29,7 +29,7 @@ Also you must include these units on the project.
   * Vcl.Styles.Utils.Forms        //Style dilaogs box (class #32770)
   * Vcl.Styles.Utils.StdCtrls     //Style buttons, static, and so on
   * Vcl.Styles.Utils.ComCtrls     //Style SysTreeView32, SysListView32
-  * Vcl.Styles.Utils.ScreenTips   //Style Screen 
+  * Vcl.Styles.Utils.ScreenTips   //Style the tooltips_class32 class 
   * Vcl.Styles.Utils.SysControls  
   * Vcl.Styles.Utils.SysStyleHook 
 
