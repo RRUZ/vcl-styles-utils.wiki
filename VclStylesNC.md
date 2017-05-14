@@ -6,22 +6,22 @@ The next code shows how add a button to the title bar of the form.
 ```delphi
 procedure TForm1.FormCreate(Sender: TObject);
 begin
- NCControls:=TNCControls.Create(Self);
+ NCControls := TNCControls.Create(Self);
  //Set the image list
  NCControls.Images := ImageList1;
  //Add a NC Button
- NCControls.ButtonsList.Add;
+ NCControls.Controls.AddEx<TNCButton>;
  //Set the style of the button
- NCControls[0].Style := nsSplitButton;
+ NCControls[0].GetAs<TNCButton>.Style := nsSplitButton;
  //Set the style of the image
- NCControls[0].ImageStyle := isGrayHot;
- NCControls[0].ImageIndex := 3;
+ NCControls[0].GetAs<TNCButton>.ImageStyle := isGrayHot;
+ NCControls[0].GetAs<TNCButton>.ImageIndex := 3;
  //Set the bounds
  NCControls[0].BoundsRect := Rect(30,5,100,25);
  NCControls[0].Caption := 'Menu';
  //Assign the menu and events.
- NCControls[0].DropDownMenu:= PopupMenu1;
- NCControls[0].OnClick := ButtonNCClick;
+ NCControls[0].GetAs<TNCButton>.DropDownMenu:= PopupMenu1;
+ NCControls[0].GetAs<TNCButton>.OnClick := ButtonNCClick;
 end;
 
 ```
