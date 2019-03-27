@@ -4,11 +4,11 @@ The <a href='https://github.com/RRUZ/vcl-styles-utils/blob/master/Common/Vcl.Sty
 
 As you can see some controls uses the native windows theme to draw the highlight colors.
 
-![https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/full.png](https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/full.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/full.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/full.png)
 
 Including the Vcl.Styles.Hook unit in your project the system colors are replaced by the proper VCL Style colors.
 
-![https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/Full_Fix.png](https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/Full_Fix.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/Full_Fix.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/Full_Fix.png)
 
 When you uses a TListView setting the CheckBoxes property to True and with the VCL Styles enabled the control will look like so
 
@@ -29,11 +29,11 @@ ListView with VCL Styles + Vcl.Styles.Hooks unit
 
 A similar improvement was applied to the TTreeview controls. by default the opened and closed glyphs are draw using the native look and feel
 
-![https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/treeview_nohook.png](https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/treeview_nohook.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/treeview_nohook.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/treeview_nohook.png)
 
 And now using the VCL.Styles.Hooks unit
 
-![https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/treeview_hook.png](https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/Hooks%20Images/treeview_hook.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/treeview_hook.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/treeview_hook.png)
 
 ### DateTime Controls ###
 
@@ -49,7 +49,7 @@ TDateTimePicker and TMonthCalendar with VCL Styles + Vcl.Styles.Hooks unit
 ![https://theroadtodelphi.files.wordpress.com/2014/11/2014-11-04-11_54_31-demo-embarcadero-rad-studio-xe2-vcl-styles-hooks-running-built.png](https://theroadtodelphi.files.wordpress.com/2014/11/2014-11-04-11_54_31-demo-embarcadero-rad-studio-xe2-vcl-styles-hooks-running-built.png)
 
 
-For more info check the articles
+For more info check these articles
 
 * [VCL Styles Utils New Feture](http://theroadtodelphi.wordpress.com/2014/08/06/vcl-styles-utils-new-feature/)
 * [VCL Styles Utils Project New Addition - Patch for System Colors ](http://theroadtodelphi.wordpress.com/2013/12/07/vcl-styles-utils-project-new-addition-patch-for-system-colors/)
