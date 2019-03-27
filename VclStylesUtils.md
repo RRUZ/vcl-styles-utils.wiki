@@ -6,13 +6,13 @@ Currently all these operations are supported.
 
 Modify the Hue, Saturation and Lightness for the visual elements and fonts of the VCL Styles.
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerHSL.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerHSL.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerHSL.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerHSL.png)
 
 ### RGB ###
 
 Change the values of the RGB components for the visual elements and fonts of the VCL Styles.
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerRGB.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerRGB.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerRGB.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerRGB.png)
 
 
 
@@ -21,11 +21,11 @@ Change the values of the RGB components for the visual elements and fonts of the
 Use any color and available blend effect (Burn, Additive, Dodge, Overlay, Difference, Lighten, Darken, Screen) to customize the visual elements and fonts colors of the VCL Styles.
 
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerBlend.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/EqualizerBlend.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerBlend.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/EqualizerBlend.png)
 
 Check this form with the _Carbon_ style applied.
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/CarbonSimple.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/CarbonSimple.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/CarbonSimple.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/CarbonSimple.png)
 
 ```delphi
 
@@ -61,7 +61,7 @@ end;
 
 And this is the result after of apply the above code
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/CarbonSimple_After.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/CarbonSimple_After.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/CarbonSimple_After.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/CarbonSimple_After.png)
 
 
 
