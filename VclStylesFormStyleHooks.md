@@ -4,10 +4,10 @@ You can check a sample application of hoe use these style hooks [here](https://g
 
 ### Screenshots ###
 
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/backimage1.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/backimage1.png)
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/backimage2.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/backimage2.png)
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/ncbackimage2.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/ncbackimage2.png)
-![http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/ncimage1.png](http://dl.dropbox.com/u/12733424/Blog/Vcl%20Utils/ncimage1.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/backimage1.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/backimage1.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/backimage2.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/backimage2.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/ncbackimage2.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/ncbackimage2.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/ncimage1.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/ncimage1.png)
 
 ### Related articles ###
 
