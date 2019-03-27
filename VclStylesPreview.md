@@ -5,21 +5,21 @@ Check the next sample code
 ```delphi
 
  var 
-  StyleName : string;
+  StyleName: string;
   SourceInfo: TSourceInfo;
-  LStyle : TCustomStyleServices;
-  FPreview : TVclStylesPreview;
+  LStyle: TCustomStyleServices;
+  FPreview: TVclStylesPreview;
  begin
-  FPreview:=TVclStylesPreview.Create(Self);
-  FPreview.Parent:=PanelPreview;
+  FPreview := TVclStylesPreview.Create(Self);
+  FPreview.Parent := PanelPreview;
   FPreview.BoundsRect := PanelPreview.ClientRect;
-  StyleName:='Carbon';
+  StyleName := 'Carbon';
  if (StyleName <>'') and (not SameText(StyleName, 'Windows')) then
  begin
    TStyleManager.StyleNames;//call DiscoverStyleResources
-   LStyle:=TStyleManager.Style[StyleName];
-   FPreview.Caption:=StyleName;
-   FPreview.Style:=LStyle;
+   LStyle := TStyleManager.Style[StyleName];
+   FPreview.Caption := StyleName;
+   FPreview.Style := LStyle;
    TVclStylesPreviewClass(FPreview).Paint;
  end;
  ....
@@ -27,6 +27,6 @@ Check the next sample code
 
 ```
 
-![https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/VCLStyles_Previewer.png](https://dl.dropboxusercontent.com/u/12733424/Blog/VCl%20Utils/VCLStyles_Previewer.png)
+![https://github.com/RRUZ/vcl-styles-utils/blob/master/images/VCLStyles_Previewer.png](https://github.com/RRUZ/vcl-styles-utils/blob/master/images/VCLStyles_Previewer.png)
 
 Check out a sample application [here](https://github.com/RRUZ/vcl-styles-utils/tree/master/Vcl%20Styles%20Preview%20(Demo%20App)).
